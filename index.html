@@ -79,3 +79,26 @@ footer{text-align:center;color:#888;padding:30px}
 <footer>NEXORA AI © 2026</footer>
 </body>
 </html>
+<div id="chat" style="display:none;background:#151e32;padding:20px;border-radius:15px;margin:20px 0">
+<h2>NEXORA AI 🤖</h2>
+<div id="messages" style="height:250px;overflow:auto"></div>
+<input id="question" placeholder="اكتب سؤالك هنا..." style="width:100%;padding:14px;margin:10px 0">
+<button onclick="sendMessage()">إرسال</button>
+<button onclick="closeChat()">إغلاق</button>
+</div>
+
+<script>
+function openChat(){
+document.getElementById('chat').style.display='block';
+}
+function closeChat(){
+document.getElementById('chat').style.display='none';
+}
+function sendMessage(){
+let q=document.getElementById('question');
+if(!q.value.trim())return;
+document.getElementById('messages').innerHTML +=
+'<p>أنت: '+q.value.replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</p>';
+q.value='';
+}
+</script>
