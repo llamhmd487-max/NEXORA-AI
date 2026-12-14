@@ -1,24 +1,168 @@
 
-const lines = [
-["green","[ SYSTEM ] Connecting to secret database..."],
-["green","[ SYSTEM ] Connection established."],
-["red","[ WARNING ] CLASSIFIED FILE DETECTED"],
-["green","========== PERSONAL INFORMATION =========="],
-["white","الاسم: بسمه قاسم"],
-["white","اسم الزوج: فايز احمد علي شمسان الزريقي"],
-["white","المهنة: Makeup Artist"],
-["white","عمل الزوج: حراسة منزل"],
-["white","مكان الولادة: تعز - اليمن"],
-["white","عدد حسابات Facebook: 2"],
-["white","عدد الصور: 25"],
-["red","رقم الهاتف: PRIVATE"],
-["red","البريد الإلكتروني: PRIVATE"],
-["red","الموقع والنشاط: PRIVATE"],
-["green","========== SYSTEM ANALYSIS =========="],
-["green","[+] Reading profile data..."],
-["green","[+] Analyzing digital records..."],
-["green","[+] Scanning database..."],
-["green","[+] Generating classified report..."],
-["red","[!] ACCESS RESTRICTED"],
-["green","[ SYSTEM ] FILE CLOSED."]
-];
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SECRET DATABASE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #030806;
+  color: #00ff88;
+  font-family: monospace;
+  padding: 15px;
+  margin: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 25px auto;
+}
+
+.header {
+  text-align: center;
+  border: 1px solid #00ff88;
+  padding: 20px;
+  box-shadow: 0 0 15px #00ff8844;
+  margin-bottom: 25px;
+}
+
+h1 {
+  text-shadow: 0 0 12px #00ff88;
+}
+
+.status {
+  color: #00ff88;
+  font-size: 13px;
+}
+
+.person {
+  background: #07130d;
+  border: 1px solid #087b46;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 12px #00ff8822;
+}
+
+.person h2 {
+  color: #00ff88;
+  border-bottom: 1px solid #087b46;
+  padding-bottom: 12px;
+}
+
+.info {
+  background: #0b1d13;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border-right: 3px solid #00ff88;
+}
+
+.label {
+  color: #70c99b;
+  display: block;
+  font-size: 13px;
+}
+
+.value {
+  color: white;
+  display: block;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+
+.footer {
+  text-align: center;
+  color: #488866;
+  padding: 20px;
+  border-top: 1px solid #124d32;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>◈ SECRET DATABASE ◈</h1>
+<p class="status">● SYSTEM ONLINE</p>
+<p>PRIVATE INFORMATION SYSTEM</p>
+</div>
+
+<!-- PERSON 01 -->
+<div class="person">
+
+<h2>PERSON 01 — بسمة قاسم</h2>
+
+<div class="info">
+<span class="label">الاسم:</span>
+<span class="value">بسمة قاسم</span>
+</div>
+
+<div class="info">
+<span class="label">المهنة:</span>
+<span class="value">ميكب ارتست</span>
+</div>
+
+<div class="info">
+<span class="label">رقم الهاتف:</span>
+<span class="value">772262070</span>
+</div>
+
+<div class="info">
+<span class="label">البريد الإلكتروني:</span>
+<span class="value">m*****2@gmail.com</span>
+</div>
+
+<div class="info">
+<span class="label">حسابات فيسبوك:</span>
+<span class="value">2 حسابات</span>
+</div>
+
+<div class="info">
+<span class="label">مكان الولادة:</span>
+<span class="value">تعز - اليمن</span>
+</div>
+
+<div class="info">
+<span class="label">عدد الصور:</span>
+<span class="value">25 صورة</span>
+</div>
+
+</div>
+
+<!-- PERSON 02 -->
+<div class="person">
+
+<h2>PERSON 02 — فايز أحمد علي شمسان الزريقي</h2>
+
+<div class="info">
+<span class="label">الاسم:</span>
+<span class="value">فايز أحمد علي شمسان الزريقي</span>
+</div>
+
+<div class="info">
+<span class="label">المهنة / العمل:</span>
+<span class="value">حسب المعلومات المدخلة: حراسة منزل وليد</span>
+</div>
+
+</div>
+
+<div class="footer">
+SECRET DATABASE © 2026
+<br>
+SYSTEM STATUS: ACTIVE
+</div>
+
+</div>
+
+</body>
+</html>
