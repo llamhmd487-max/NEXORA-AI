@@ -4,165 +4,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SECRET DATABASE</title>
+<title>HACKER TERMINAL</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#020604;
+ color:#00ff66;
+ font-family:monospace;
+ padding:20px;
 }
-
-body {
-  background: #030806;
-  color: #00ff88;
-  font-family: monospace;
-  padding: 15px;
-  margin: 0;
+.container{
+ max-width:700px;
+ margin:30px auto;
+ border:1px solid #00ff66;
+ padding:20px;
+ box-shadow:0 0 25px #00ff6644;
+ background:#030b06;
 }
-
-.container {
-  max-width: 700px;
-  margin: 25px auto;
+h1{
+ text-align:center;
+ text-shadow:0 0 15px #00ff66;
 }
-
-.header {
-  text-align: center;
-  border: 1px solid #00ff88;
-  padding: 20px;
-  box-shadow: 0 0 15px #00ff8844;
-  margin-bottom: 25px;
+.status{
+ color:#ff3333;
+ text-align:center;
+ animation:blink 1s infinite;
 }
-
-h1 {
-  text-shadow: 0 0 12px #00ff88;
+@keyframes blink{
+ 50%{opacity:0}
 }
-
-.status {
-  color: #00ff88;
-  font-size: 13px;
+.bar{
+ height:8px;
+ background:#15351f;
+ margin:20px 0;
 }
-
-.person {
-  background: #07130d;
-  border: 1px solid #087b46;
-  padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 8px;
-  box-shadow: 0 0 12px #00ff8822;
+.progress{
+ height:100%;
+ width:100%;
+ background:#00ff66;
+ box-shadow:0 0 12px #00ff66;
 }
-
-.person h2 {
-  color: #00ff88;
-  border-bottom: 1px solid #087b46;
-  padding-bottom: 12px;
+.info{
+ border:1px solid #14552d;
+ padding:12px;
+ margin:12px 0;
+ background:#06140b;
 }
-
-.info {
-  background: #0b1d13;
-  padding: 12px;
-  margin: 10px 0;
-  border-radius: 5px;
-  border-right: 3px solid #00ff88;
+.info span{
+ color:#fff;
 }
-
-.label {
-  color: #70c99b;
-  display: block;
-  font-size: 13px;
-}
-
-.value {
-  color: white;
-  display: block;
-  margin-top: 7px;
-  overflow-wrap: anywhere;
-  font-size: 15px;
-}
-
-.footer {
-  text-align: center;
-  color: #488866;
-  padding: 20px;
-  border-top: 1px solid #124d32;
+.footer{
+ text-align:center;
+ color:#777;
+ font-size:12px;
+ margin-top:25px;
 }
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
-<div class="header">
-<h1>◈ SECRET DATABASE ◈</h1>
-<p class="status">● SYSTEM ONLINE</p>
-<p>PRIVATE INFORMATION SYSTEM</p>
+<h1>⚡ HACKER TERMINAL ⚡</h1>
+
+<p class="status">● SIMULATION MODE — DEMO DATA</p>
+
+<div class="bar">
+<div class="progress"></div>
 </div>
 
-<!-- PERSON 01 -->
-<div class="person">
+<p>> جاري تحميل قاعدة البيانات...</p>
+<p>> جاري فحص المعلومات...</p>
+<p>> تم فتح الملف التجريبي بنجاح.</p>
 
-<h2>PERSON 01 — بسمة قاسم</h2>
-
-<div class="info">
-<span class="label">الاسم:</span>
-<span class="value">بسمة قاسم</span>
-</div>
+<h3>📁 PERSONAL PROFILE</h3>
 
 <div class="info">
-<span class="label">المهنة:</span>
-<span class="value">ميكب ارتست</span>
+الاسم: <span>اسم تجريبي</span>
 </div>
 
 <div class="info">
-<span class="label">رقم الهاتف:</span>
-<span class="value">772262070</span>
+مكان الإقامة: <span>عدن - اليمن</span>
 </div>
 
 <div class="info">
-<span class="label">البريد الإلكتروني:</span>
-<span class="value">m*****2@gmail.com</span>
+المهنة: <span>غير محدد</span>
 </div>
 
 <div class="info">
-<span class="label">حسابات فيسبوك:</span>
-<span class="value">2 حسابات</span>
+مكان الميلاد: <span>اليمن</span>
 </div>
 
 <div class="info">
-<span class="label">مكان الولادة:</span>
-<span class="value">تعز - اليمن</span>
+رقم الهاتف: <span>000000000</span>
 </div>
 
 <div class="info">
-<span class="label">عدد الصور:</span>
-<span class="value">25 صورة</span>
-</div>
-
-</div>
-
-<!-- PERSON 02 -->
-<div class="person">
-
-<h2>PERSON 02 — فايز أحمد علي شمسان الزريقي</h2>
-
-<div class="info">
-<span class="label">الاسم:</span>
-<span class="value">فايز أحمد علي شمسان الزريقي</span>
+البريد الإلكتروني: <span>example@email.com</span>
 </div>
 
 <div class="info">
-<span class="label">المهنة / العمل:</span>
-<span class="value">حسب المعلومات المدخلة: حراسة منزل وليد</span>
+عدد الحسابات: <span>2 (بيانات تجريبية)</span>
 </div>
 
+<div class="info">
+حالة النشاط: <span>غير متاح</span>
 </div>
+
+<div class="info">
+عدد الصور: <span>25 (رقم تجريبي)</span>
+</div>
+
+<p class="status">✔ SYSTEM SCAN COMPLETED</p>
 
 <div class="footer">
-SECRET DATABASE © 2026
-<br>
-SYSTEM STATUS: ACTIVE
+HACKER INTERFACE V1.0<br>
+FICTIONAL DEMONSTRATION
 </div>
 
 </div>
-
 </body>
 </html>
